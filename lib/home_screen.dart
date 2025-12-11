@@ -113,7 +113,7 @@ class _HomeScreenState extends State<HomeScreen> {
           return StreamBuilder<QuerySnapshot>(
             stream: FirebaseFirestore.instance
                 .collection('monitored_users')
-                .where('requestedBy', isEqualTo: userEmail)
+                .where('requestedBy', isEqualTo: userEmail)//j
                 .snapshots(),
             builder: (context, snapshot) {
               if (snapshot.connectionState == ConnectionState.waiting) {
